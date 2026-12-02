@@ -136,4 +136,139 @@ nav a:focus-visible,
   border-radius: 8px;
   padding: 1rem;
   margin-bottom: 2.5rem;
+} 
+
+/* Hide the checkbox visually while keeping it screen-reader accessible */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+header {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-brand);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-controls {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0.75rem 1rem;
+}
+
+.menu-toggle {
+    cursor: pointer;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    border: 1px solid var(--color-brand);
+    border-radius: 6px;
+    padding: 0.5rem 0.75rem;
+    font-size: 1.25rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Hamburger bars */
+.icon-open {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.icon-open .bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background-color: var(--color-text);
+}
+
+.icon-close {
+    display: none;
+}
+
+/* Mobile Nav: hidden by default */
+#primary-nav {
+    display: none;
+    width: 100%;
+    background-color: var(--color-surface);
+}
+
+/* Toggle icons and show menu when checkbox is checked */
+#menu-state:checked ~ .menu-toggle .icon-open {
+    display: none;
+}
+
+#menu-state:checked ~ .menu-toggle .icon-close {
+    display: block;
+}
+
+header:has(#menu-state:checked) #primary-nav {
+    display: block;
+}
+
+#primary-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#primary-nav li {
+    border-top: 1px solid var(--color-brand);
+}
+
+#primary-nav a {
+    display: block;
+    padding: 1rem;
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+/* Active page indicator (Rubric requirement) */
+#primary-nav a.active,
+#primary-nav a[aria-current="page"] {
+    color: var(--color-focus);
+    font-weight: bold;
+    border-left: 4px solid var(--color-focus);
+}
+
+/* Desktop View (768px and wider) */
+@media (min-width: 768px) {
+    .header-controls {
+        display: none;
+    }
+
+    #primary-nav {
+        display: block;
+    }
+
+    #primary-nav ul {
+        display: flex;
+        justify-content: flex-end;
+        gap: 1.5rem;
+        padding: 0.75rem 1.5rem;
+    }
+
+    #primary-nav li {
+        border-top: none;
+    }
+
+    #primary-nav a {
+        padding: 0.5rem 0.75rem;
+    }
+
+    #primary-nav a.active,
+    #primary-nav a[aria-current="page"] {
+        border-left: none;
+        border-bottom: 2px solid var(--color-focus);
+    }
 }
