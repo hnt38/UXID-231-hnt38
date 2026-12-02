@@ -9,5 +9,11 @@ I want to make a website for one of my favorite Japanese bands 0.1g no Gosan. Th
 
 
 ## AI use 
-I plan to use  Google Gemini throughout this course to troubleshoot my code and check its format, since I am not fully confident coding in JavaScript.  
+I plan to use  Google Gemini throughout this course to troubleshoot my code and check its format, since I am not fully confident coding in JavaScript.   
+## AI Usage & Citations
+* **Google Gemini** was consulted during the development of this project for:
+  * Designing and structuring the custom CSS token system (`:root`) and dark color palette.
+  * Implementing the mobile-responsive hamburger navigation menu using the CSS checkbox hack.
+  * Checking W3C CSS syntax formatting and accessibility best practices.
+
 
