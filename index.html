@@ -8,17 +8,36 @@
 </head>
 <body>
    <header>
-    <h1>0.1g no gosan Menu</h1> 
+    <div class="header-controls">
+        <!--  checkbox state manager -->
+        <input type="checkbox" id="menu-state" class="visually-hidden">
 
-    <nav aria-label="Primary"> 
+        
+        <label for="menu-state" class="menu-toggle">
+            <span class="visually-hidden">Toggle menu</span>
+            
+            <!-- Open Icon  -->
+            <span class="icon icon-open" aria-hidden="true">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </span>
+
+            <!-- Close Icon -->
+            <span class="icon icon-close" aria-hidden="true">✕</span>
+        </label>
+    </div>
+
+    <!-- Primary Nav -->
+    <nav id="primary-nav" aria-label="Primary"> 
         <ul> 
-    <li><a href="index.html">Home</a></li>
-    <li><a href="disco.html">Discography &amp; Schedule</a></li> 
-    <li><a href="about.html">About</a></li> 
-    <li><a href="contact.html">Contact</a></li> 
+            <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+            <li><a href="disco.html">Discography & Schedule</a></li> 
+            <li><a href="about.html">About</a></li> 
+            <li><a href="contact.html">Contact</a></li> 
         </ul> 
     </nav> 
-   </header> 
+</header>
 
 
    <main>  
