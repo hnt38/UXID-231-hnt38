@@ -9,7 +9,7 @@
 
 /* (:root)*/
 :root {  
-    --font-base: 'M PLUS Rounded 1c', system-ui, -apply system, Blink MacSystemFont,sans-serif; 
+    --font-base: 'M PLUS Rounded 1c', system-ui, -apple-system,  Blink MacSystemFont,sans-serif; 
     --font-heading: 'M PLUS Rounded 1c',sans-serif;
 
     --font-size-small: 0.875rem;
@@ -61,7 +61,18 @@ a {
   max-width: 100%;
   height: auto;
   display: block;
+}  
+
+#welcome img { 
+    max-width 240px; 
+    margin: 0 auto 1rem auto; 
 }
+
+#band-photo img { 
+max-width: 280px;
+  margin: 0 auto 1rem auto;
+}
+
 
 /* Combinators on type selectors*/
 nav a {
